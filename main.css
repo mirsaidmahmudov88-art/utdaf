@@ -1,0 +1,40 @@
+.dd{
+    background-color: rgb(62, 155, 62);
+    text-align: center;
+    color: white;
+    width: 1225px;
+    height: auto;
+}
+.gg{
+    color: white;
+}
+.qq{
+    resize: vertical;
+    width: 400px;
+    height: auto;
+}
+button{
+   background-color: green;
+   color: white;
+   width: 250px;
+}
+.aa{
+    background-color: rgb(175, 175, 175);
+}
+table{
+    border: 1px solid black;
+    width: 700px;
+    text-align: left;
+    border-collapse: collapse;
+}
+th, th{
+    border: 1px solid black;
+    width: 700px;
+} 
+.ff{
+    background-color: rgb(177, 177, 177);
+}
+.bb{
+    background-color: black;
+    color: white;
+}
